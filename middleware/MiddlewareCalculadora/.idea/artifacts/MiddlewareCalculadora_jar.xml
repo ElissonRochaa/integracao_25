@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="MiddlewareCalculadora:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/MiddlewareCalculadora_jar</output-path>
+    <root id="archive" name="MiddlewareCalculadora.jar">
+      <element id="module-output" name="MiddlewareCalculadora" />
+    </root>
+  </artifact>
+</component>
