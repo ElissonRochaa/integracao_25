@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package notas;
+
+// Definição do serviço
+service NotasService {
+  // Método remoto que recebe um aluno e retorna a nota
+  rpc GetNota (AlunoRequest) returns (NotaResponse);
+}
+
+// Mensagem de entrada
+message AlunoRequest {
+  string nome = 1;
+}
+
+// Mensagem de saída
+message NotaResponse {
+  string nome = 1;
+  double nota = 2;
+}
